@@ -1,4 +1,4 @@
-# 
+# Custom Vegas Pro for PC addons is the best Vegas Pro for PC addons with stream-scheduling and MIDI-editing. Safe, reliable, and optimized for maximum performance.
 
 
 
